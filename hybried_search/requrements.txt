@@ -1,0 +1,13 @@
+
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+langchain-classic
+chromadb
+sentence-transformers
+rank-bm25
+pypdf
+python-dotenv
